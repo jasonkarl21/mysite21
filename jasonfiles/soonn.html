@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Full Screen Background</title>
+    <style>
+        .container_box{
+            width: 60%;
+            border:1px solid black;
+            background: deepskyblue;
+            height: 700px;
+
+        }
+        h2{
+            font-family: cursive;
+            font-size: 25pt;
+        }    
+        .audio_box{
+            width: 40%;
+            background: black;
+            height: 80px;
+            border-radius: 20px;
+            margin: auto;
+            box-shadow: 0 5px 5px #black;
+            padding: 20px;
+        }
+        .title{
+            font-family: sans-serif;
+            font-size: 10pt;
+            font-weight: Bold;
+            color: whitesmoke;
+            margin-bottom: 5px;
+        }
+        .description{
+            font-family: sans-serif;
+            font-size: 8pt;
+            font-weight: Bold;
+            color: whitesmoke;
+            margin-top: 2px;
+        }
+        .video_box{
+            border-radius: 50px;
+            width:45%;
+            background:#08519c;
+            height:400px;
+            width:300px;
+            margin: auto;
+            padding-top: 20px;
+            margin-top: 40px;
+        }
+        video{
+            height:385px;
+            width:300px;
+            border-radius: 30px;
+        }
+        audio{
+            width: 100%;
+        }
+    </style>
+
+</head>
+<body>
+    <div style="height: auto;width:60%; height:800px;border:1px solid black;background:#08519c; margin:auto; padding: 90px;text-align: center;">
+        <h2>HTML Audio and Video Elements</h2>
+
+        <div class="audio_box">
+            <div class="title">Audio Element</div>
+
+            <audio controls>
+                <source src="dial.wav" type="audio/wav">
+                Doesn't support the audio tag.
+            </audio>
+
+            <div class="description">This was created using the audio tag.</div>
+        </div>
+
+        <div class="video_box">
+            <div class="title" style="color: black;">Video Element</div>
+
+            <video controls>
+                <source src="wews.mp4 " type="video/mp4">
+                Doesn't support the video tag.
+            </video>
+            
+        </div>
+
+    </div>
+
+</body>   
+</html>
